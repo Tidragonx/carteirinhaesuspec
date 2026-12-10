@@ -1,0 +1,57 @@
+{
+  "versao": 1,
+  "verificado_em": "2026-12-10T12:00:00+00:00",
+  "preparos": [
+    {
+      "sigtap": "0202050017",
+      "nome": "ANALISE DE CARACTERES FISICOS, ELEMENTOS E SEDIMENTO DA URINA",
+      "orientacao": "Jejum não necessário. Prefira a primeira urina da manhã ou fique ao menos 2 horas sem urinar."
+    },
+    {
+      "sigtap": "0202050025",
+      "nome": "CLEARANCE DE CREATININA",
+      "orientacao": "Ao acordar, despreze a primeira urina e anote o horário. Recolha todas as urinas do dia e da noite no frasco do laboratório; no dia seguinte, colha também a urina do mesmo horário. Mantenha o frasco tampado e refrigerado ou em local fresco e protegido da luz, conforme o laboratório. Se perder uma micção, reinicie a coleta. Consulte o laboratório se o frasco encher ou se estiver menstruada. Mantenha a rotina de água e alimentação e evite exercício intenso antes e durante a coleta, salvo orientação contrária. Entregue conforme agendado. Confirme com o laboratório os demais requisitos deste exame, inclusive eventual coleta de sangue."
+    },
+    {
+      "sigtap": "0202050033",
+      "nome": "CLEARANCE DE FOSFATO",
+      "orientacao": "Ao acordar, despreze a primeira urina e anote o horário. Recolha todas as urinas do dia e da noite no frasco do laboratório; no dia seguinte, colha também a urina do mesmo horário. Mantenha o frasco tampado e refrigerado ou em local fresco e protegido da luz, conforme o laboratório. Se perder uma micção, reinicie a coleta. Consulte o laboratório se o frasco encher ou se estiver menstruada. Mantenha a rotina de água e alimentação e evite exercício intenso antes e durante a coleta, salvo orientação contrária. Entregue conforme agendado. Confirme com o laboratório os demais requisitos deste exame, inclusive eventual coleta de sangue."
+    },
+    {
+      "sigtap": "0202050041",
+      "nome": "CLEARANCE DE UREIA",
+      "orientacao": "Ao acordar, despreze a primeira urina e anote o horário. Recolha todas as urinas do dia e da noite no frasco do laboratório; no dia seguinte, colha também a urina do mesmo horário. Mantenha o frasco tampado e refrigerado ou em local fresco e protegido da luz, conforme o laboratório. Se perder uma micção, reinicie a coleta. Consulte o laboratório se o frasco encher ou se estiver menstruada. Mantenha a rotina de água e alimentação e evite exercício intenso antes e durante a coleta, salvo orientação contrária. Entregue conforme agendado. Confirme com o laboratório os demais requisitos deste exame, inclusive eventual coleta de sangue."
+    },
+    {
+      "sigtap": "0202030105",
+      "nome": "DOSAGEM DE ANTIGENO PROSTATICO ESPECIFICO (PSA)",
+      "orientacao": "Evite ejaculação ou relações sexuais por 48 a 72 horas e bicicleta, moto e equitação por 48 horas. O documento orienta evitar álcool por 72 horas. Informe ao laboratório o uso de biotina ou polivitamínicos; confirme com o médico ou laboratório qualquer suspensão. Em geral, o PSA isolado não exige jejum, mas outros exames podem exigir."
+    },
+    {
+      "sigtap": "0202050114",
+      "nome": "DOSAGEM DE PROTEINAS (URINA DE 24 HORAS)",
+      "orientacao": "Ao acordar, despreze a primeira urina e anote o horário. Recolha todas as urinas do dia e da noite no frasco do laboratório; no dia seguinte, colha também a urina do mesmo horário. Mantenha o frasco tampado e refrigerado ou em local fresco e protegido da luz, conforme o laboratório. Se perder uma micção, reinicie a coleta. Consulte o laboratório se o frasco encher ou se estiver menstruada. Mantenha a rotina de água e alimentação e evite exercício intenso antes e durante a coleta, salvo orientação contrária. Entregue conforme agendado."
+    },
+    {
+      "sigtap": "0202020380",
+      "nome": "HEMOGRAMA COMPLETO",
+      "orientacao": "Jejum mínimo de 8 horas para adultos e 6 horas para crianças; água é permitida."
+    },
+    {
+      "sigtap": "0202040089",
+      "nome": "PESQUISA DE LARVAS NAS FEZES",
+      "orientacao": "Não é necessário jejum. Conforme orientação médica, evite laxantes, antiácidos, carvão vegetal, bário, bismuto e contrastes radiológicos nas 72 horas anteriores. Informe uso de antibióticos ou antiparasitários. Urine antes de evacuar e não deixe as fezes entrarem em contato com urina, água ou borda do vaso. Com a pazinha, colha pequenas porções de diferentes partes das fezes no frasco. Sem conservante, mantenha refrigerado entre 2 °C e 8 °C e entregue em até 24 horas. Confirme com o laboratório o método e o prazo específicos deste exame."
+    },
+    {
+      "sigtap": "0202040127",
+      "nome": "PESQUISA DE OVOS E CISTOS DE PARASITAS",
+      "orientacao": "Não é necessário jejum. Conforme orientação médica, evite laxantes, antiácidos, carvão vegetal, bário, bismuto e contrastes radiológicos nas 72 horas anteriores. Informe uso de antibióticos ou antiparasitários. Urine antes de evacuar e não deixe as fezes entrarem em contato com urina, água ou borda do vaso. Com a pazinha, colha pequenas porções de diferentes partes das fezes no frasco. Sem conservante, mantenha refrigerado entre 2 °C e 8 °C e entregue em até 24 horas."
+    },
+    {
+      "sigtap": "0202040178",
+      "nome": "PESQUISA DE TROFOZOITAS NAS FEZES",
+      "orientacao": "Não é necessário jejum. Conforme orientação médica, evite laxantes, antiácidos, carvão vegetal, bário, bismuto e contrastes radiológicos nas 72 horas anteriores. Informe uso de antibióticos ou antiparasitários. Urine antes de evacuar e não deixe as fezes entrarem em contato com urina, água ou borda do vaso. Com a pazinha, colha pequenas porções de diferentes partes das fezes no frasco. Sem conservante, mantenha refrigerado entre 2 °C e 8 °C e entregue em até 24 horas. Confirme com o laboratório o método e o prazo específicos deste exame."
+    }
+  ]
+}
+
