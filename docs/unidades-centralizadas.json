@@ -1,0 +1,108 @@
+{
+  "versao": 1,
+  "verificado_em": "2026-12-10T12:00:00+00:00",
+  "unidades": [
+    {
+      "nome": "Digimax Arujá",
+      "endereco": "Av. Amazonas, 491 - Jardim Renata, Arujá - SP, 07402-085",
+      "referencia": "",
+      "telefone": "(11) 96267-0243",
+      "aliases": [
+        "Digimax Arujá",
+        "Digimax"
+      ]
+    },
+    {
+      "nome": "HM Diagnóstico por Imagem",
+      "endereco": "Av. Getúlio Vargas, 88 - Centro, Arujá - SP, 07400-230",
+      "referencia": "",
+      "telefone": "(11) 4651-199",
+      "aliases": [
+        "HM Diagnóstico por Imagem",
+        "HM Diagnóstico por Imagem Arujá"
+      ]
+    },
+    {
+      "nome": "CURIE MEDICINA DIAGNÓSTICA - ARUJÁ",
+      "endereco": "Rua Wenceslau Braz, 53, Jardim Rincão, Arujá - SP, 07400-455",
+      "referencia": "",
+      "telefone": "(11) 4654-2166",
+      "aliases": [
+        "CURIE MEDICINA DIAGNÓSTICA - ARUJÁ",
+        "CURIE MEDICINA DIAGNÓSTICA ARUJÁ"
+      ]
+    },
+    {
+      "nome": "LABORATORIO CINQUE ANALISES CLINICAS ARUJA",
+      "endereco": "Rua Olavo Bilac, 45 - Vila Flora Regina (Jardim Rincão), Arujá - SP, 07400-525",
+      "referencia": "",
+      "telefone": "(11) 91561-2978",
+      "aliases": [
+        "LABORATORIO CINQUE ANALISES CLINICAS ARUJA",
+        "LABORATORIO CINQUE ANALISES CLINICAS"
+      ]
+    },
+    {
+      "nome": "PAM POSTO DE ATENDIMENTO MEDICO BARRETO ARUJA",
+      "endereco": "Rua Rogério de Andrade Santos, 200 - Parque Rodrigo Barreto, Arujá - SP, 07417-195",
+      "referencia": "",
+      "telefone": "(11) 4652-0100 / (11) 4653-2707",
+      "aliases": [
+        "PAM POSTO DE ATENDIMENTO MEDICO BARRETO ARUJA",
+        "PAM POSTO DE ATENDIMENTO MEDICO BARRETO"
+      ]
+    },
+    {
+      "nome": "HOSPITAL DALILA FERREIRA BARBOSA ARUJA",
+      "endereco": "Rua Diomar Fernandes Negretti, 400 (ou Rua Maria de Lourdes Máximo, 75) - Jardim Renata, Arujá - SP, 07432-575",
+      "referencia": "",
+      "telefone": "(11) 4655-0838 / (11) 4655-2930 / (11) 4655-2931 / (11) 4652-3000",
+      "aliases": [
+        "HOSPITAL DALILA FERREIRA BARBOSA ARUJA",
+        "HOSPITAL DALILA FERREIRA BARBOSA"
+      ]
+    },
+    {
+      "nome": "CEM ARUJA",
+      "endereco": "Av. dos Expedicionários, 1255 - Centro, Arujá - SP, 07400-490",
+      "referencia": "No prédio do antigo Posto de Saúde/CS II",
+      "telefone": "(11) 4653-2502 / (11) 4651-5982",
+      "aliases": [
+        "CEM ARUJA",
+        "CEM"
+      ]
+    },
+    {
+      "nome": "UBS II - Parque Rodrigo Barreto",
+      "endereco": "Rua Pedro Severino Martins, 231 - Parque Rodrigo Barreto (Centro Residencial), Arujá - SP",
+      "referencia": "",
+      "telefone": "(11) 4655-4010 / (11) 4653-3556",
+      "aliases": [
+        "UBS II - Parque Rodrigo Barreto",
+        "UBS II Parque Rodrigo Barreto"
+      ]
+    },
+    {
+      "nome": "Fisioclin Centro de Hidroterapia e Fisioterapia Especializada",
+      "endereco": "Rua Sérgio Saleh Riman, 364 - Arujá Center Ville / Vila Riman, Arujá - SP, 07401-105",
+      "referencia": "",
+      "telefone": "(11) 4653-0067 / (11) 4753-2611",
+      "aliases": [
+        "Fisioclin Centro de Hidroterapia e Fisioterapia Especializada",
+        "Fisioclin"
+      ]
+    },
+    {
+      "nome": "Associação Beneficente Luísa de Marillac (ABLM)",
+      "endereco": "Rua Mato Grosso, 89, Casa 02 - Jardim Planalto, Arujá - SP, 07402-180",
+      "referencia": "",
+      "telefone": "(11) 4653-6855 / (11) 4375-5050",
+      "aliases": [
+        "Associação Beneficente Luísa de Marillac (ABLM)",
+        "Associação Beneficente Luísa de Marillac",
+        "ABLM"
+      ]
+    }
+  ]
+}
+
