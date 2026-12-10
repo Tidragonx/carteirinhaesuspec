@@ -1,0 +1,30 @@
+name: Sincronizar preparos da planilha
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/15 * * * *'
+  push:
+    paths:
+      - '.github/workflows/sincronizar-preparos.yml'
+      - 'scripts/sincronizar-preparos.py'
+permissions:
+  contents: write
+concurrency:
+  group: sincronizar-preparos
+  cancel-in-progress: false
+jobs:
+  sincronizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validar e atualizar dados da planilha
+        run: python3 scripts/sincronizar-preparos.py
+      - name: Publicar quando houver mudanças
+        run: |
+          if git diff --quiet -- docs/preparos-centralizados.json && git ls-files --error-unmatch docs/preparos-centralizados.json >/dev/null 2>&1; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/preparos-centralizados.json
+          git commit -m 'Atualizar preparos centralizados'
+          git push
+
