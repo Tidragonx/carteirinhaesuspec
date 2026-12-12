@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "verificado_em": "2026-12-11T00:00:00+00:00",
+  "verificado_em": "2026-12-12T00:00:00+00:00",
   "preparos": [
     {
       "sigtap": "0202050017",
@@ -30,7 +30,7 @@
     {
       "sigtap": "0202050114",
       "nome": "DOSAGEM DE PROTEINAS (URINA DE 24 HORAS)",
-      "orientacao": "Ao acordar, despreze a primeira urina e anote o horário. Recolha todas as urinas do dia e da noite no frasco do laboratório; no dia seguinte, colha também a urina do mesmo horário. Mantenha o frasco tampado e refrigerado ou em local fresco e protegido da luz, conforme o laboratório. Se perder uma micção, reinicie a coleta. Consulte o laboratório se o frasco encher ou se estiver menstruada. Mantenha a rotina de água e alimentação e evite exercício intenso antes e durante a coleta, salvo orientação contrária. Entregue conforme agendado."
+      "orientacao": "Ao acordar, despeje a primeira urina e anote o horário. Recolha todas as urinas do dia e da noite no frasco do laboratório; no dia seguinte, colha também a urina do mesmo horário. Mantenha o frasco tampado e refrigerado ou em local fresco e protegido da luz, conforme o laboratório. Se perder uma micção, reinicie a coleta. Consulte o laboratório se o frasco encher ou se estiver menstruada. Mantenha a rotina de água e alimentação e evite exercício intenso antes e durante a coleta, salvo orientação contrária. Entregue conforme agendado."
     },
     {
       "sigtap": "0202020380",
